@@ -1,0 +1,6 @@
+{
+  "name": "Civic Connect",
+  "description": "Smart Municipal Grievance & Automatic Escalation System — Report. Track. Resolve. Escalate.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
